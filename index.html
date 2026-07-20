@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeAlpha Image Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Image Gallery</h1>
+    <p>CodeAlpha Frontend Internship</p>
+</header>
+
+<div class="buttons">
+    <button class="active" onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('animals')">Animals</button>
+</div>
+
+<div class="gallery">
+
+<div class="image nature">
+<img src="https://picsum.photos/id/1015/500/350" onclick="openLightbox(this.src)">
+</div>
+
+<div class="image city">
+<img src="https://picsum.photos/id/1011/500/350" onclick="openLightbox(this.src)">
+</div>
+
+<div class="image animals">
+<img src="https://picsum.photos/id/1025/500/350" onclick="openLightbox(this.src)">
+</div>
+
+<div class="image nature">
+<img src="https://picsum.photos/id/1039/500/350" onclick="openLightbox(this.src)">
+</div>
+
+<div class="image city">
+<img src="https://picsum.photos/id/1043/500/350" onclick="openLightbox(this.src)">
+</div>
+
+<div class="image animals">
+<img src="https://picsum.photos/id/1074/500/350" onclick="openLightbox(this.src)">
+</div>
+
+<div class="image nature">
+<img src="https://picsum.photos/id/1056/500/350" onclick="openLightbox(this.src)">
+</div>
+
+<div class="image city">
+<img src="https://picsum.photos/id/1060/500/350" onclick="openLightbox(this.src)">
+</div>
+
+<div class="image animals">
+<img src="https://picsum.photos/id/1084/500/350" onclick="openLightbox(this.src)">
+</div>
+
+</div>
+
+<div class="lightbox" id="lightbox">
+
+<span class="close" onclick="closeLightbox()">&times;</span>
+
+<span class="prev" onclick="changeImage(-1)">&#10094;</span>
+
+<img id="lightbox-img">
+
+<span class="next" onclick="changeImage(1)">&#10095;</span>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
